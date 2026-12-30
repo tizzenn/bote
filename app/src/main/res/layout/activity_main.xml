@@ -17,8 +17,7 @@
             android:background="?attr/colorPrimary"
             android:theme="@style/ThemeOverlay.MaterialComponents.Dark.ActionBar"
             app:popupTheme="@style/ThemeOverlay.Bote.Popup"
-            app:title="@string/titulo_lista"
-            app:titleTextColor="@android:color/white" />
+            app:title="@string/titulo_lista" />
 
         <HorizontalScrollView
             android:layout_width="match_parent"
