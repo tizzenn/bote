@@ -39,6 +39,8 @@
         <item name="hintTextColor">@color/bote_interactive</item>
     </style>
 
+    <style name="ThemeOverlay.Bote.Popup" parent="ThemeOverlay.MaterialComponents.Light" />
+
     <!-- Cabecera de sección de los formularios -->
     <style name="Bote.TextoSeccion" parent="Widget.AppCompat.TextView">
         <item name="android:textColor">@color/text_secondary</item>
