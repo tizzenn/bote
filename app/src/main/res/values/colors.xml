@@ -41,4 +41,6 @@
     <color name="avatar_6">#F57C00</color>
     <color name="avatar_7">#D81B60</color>
     <color name="avatar_8">#3949AB</color>
+    <color name="bote_interactive">#1A1A1A</color>
+    <color name="bote_interactive_on">#FFFFFF</color>
 </resources>
