@@ -10,8 +10,9 @@
         android:layout_width="match_parent"
         android:layout_height="?attr/actionBarSize"
         android:background="?attr/colorPrimary"
+        android:theme="@style/ThemeOverlay.MaterialComponents.Dark.ActionBar"
+        app:popupTheme="@style/ThemeOverlay.MaterialComponents.DayNight"
         app:title="@string/registro_titulo"
-        app:titleTextColor="@android:color/white"
         app:navigationIconTint="@android:color/white" />
 
     <FrameLayout
