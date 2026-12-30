@@ -8,7 +8,38 @@
         <item name="colorSecondary">@color/bote_accent</item>
         <item name="colorSecondaryVariant">@color/bote_accent</item>
         <item name="android:windowBackground">@color/background</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.Bote.Dialog</item>
+        <item name="materialButtonOutlinedStyle">@style/Widget.Bote.Button.Outlined</item>
+        <item name="textInputStyle">@style/Widget.Bote.TextInputLayout</item>
     </style>
+
+    <style name="ThemeOverlay.Bote.Dialog" parent="ThemeOverlay.MaterialComponents.MaterialAlertDialog">
+        <item name="buttonBarPositiveButtonStyle">@style/Widget.Bote.Button.Dialog</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Widget.Bote.Button.Dialog</item>
+        <item name="buttonBarNeutralButtonStyle">@style/Widget.Bote.Button.Dialog</item>
+    </style>
+
+    <style name="Widget.Bote.Button.Dialog" parent="Widget.MaterialComponents.Button.TextButton.Dialog">
+        <item name="android:textColor">@color/bote_interactive</item>
+        <item name="rippleColor">@color/bote_interactive</item>
+    </style>
+
+    <style name="Widget.Bote.Button.Outlined" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="android:textColor">@color/bote_interactive</item>
+        <item name="iconTint">@color/bote_interactive</item>
+    </style>
+
+    <style name="Widget.Bote.Button.Toggle" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="android:textColor">@color/bote_toggle_text</item>
+        <item name="iconTint">@color/bote_toggle_text</item>
+        <item name="backgroundTint">@color/bote_toggle_background</item>
+    </style>
+
+    <style name="Widget.Bote.TextInputLayout" parent="Widget.MaterialComponents.TextInputLayout.FilledBox">
+        <item name="hintTextColor">@color/bote_interactive</item>
+    </style>
+
+    <style name="ThemeOverlay.Bote.Popup" parent="ThemeOverlay.MaterialComponents.Light" />
 
     <!-- Cabecera de sección de los formularios -->
     <style name="Bote.TextoSeccion" parent="Widget.AppCompat.TextView">

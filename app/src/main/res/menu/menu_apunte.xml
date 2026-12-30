@@ -6,6 +6,5 @@
         android:id="@+id/accionEliminar"
         android:icon="@drawable/ic_eliminar"
         android:title="@string/accion_eliminar"
-        app:iconTint="@android:color/white"
         app:showAsAction="ifRoom" />
 </menu>

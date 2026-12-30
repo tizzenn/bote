@@ -6,21 +6,18 @@
         android:id="@+id/accionSincronizar"
         android:icon="@drawable/ic_sync"
         android:title="@string/sync_ahora"
-        app:iconTint="@android:color/white"
         app:showAsAction="ifRoom" />
 
     <item
         android:id="@+id/accionEditar"
         android:icon="@drawable/ic_editar"
         android:title="@string/accion_editar"
-        app:iconTint="@android:color/white"
         app:showAsAction="ifRoom" />
 
     <item
         android:id="@+id/accionRegistro"
         android:icon="@drawable/ic_historial"
         android:title="@string/registro_titulo"
-        app:iconTint="@android:color/white"
         app:showAsAction="ifRoom" />
 
     <item

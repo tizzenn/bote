@@ -12,4 +12,6 @@
          con el fondo (#121212): toolbar y botones siguen distinguibles. -->
     <color name="paleta_negro">#37373D</color>
     <color name="paleta_negro_oscuro">#232327</color>
+    <color name="bote_interactive">#ECECEC</color>
+    <color name="bote_interactive_on">#121212</color>
 </resources>
